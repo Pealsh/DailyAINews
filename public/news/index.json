@@ -4,11 +4,11 @@
     "date": "2026-11-30",
     "day": "絵本の日",
     "title": "AI技術ブリーフ",
-    "count": 9,
+    "count": 8,
     "heads": [
       "今日の技術トレンド要点",
-      "【GitHub】elementalsouls/Claude-BugHunter — 85スキル構成のバグバウンティ特化スキルバンドル",
-      "【GitHub】HKUDS/CLI-Anything — GUIソフトをエージェント向けCLIに変換するジェネレーター"
+      "【GitHub】elementalsouls/Claude-BugHunter — バグバウンティ特化のClaude Codeスキル集",
+      "【GitHub】backnotprop/plannotator — エージェントの計画・diff・HTMLをブラウザで注釈レビューするゲートツール"
     ]
   },
   {
