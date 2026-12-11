@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-12.md",
+    "date": "2026-12-12",
+    "day": "明太子の日",
+    "title": "AI技術ブリーフ",
+    "count": 8,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】cloudflare/security-audit-skill — 多段階エージェントでコードベースを監査するAgent Skill",
+      "【GitHub】forcedotcom/sf-skills — Salesforce公式のApex/Flow/LWC向けAgent Skills集"
+    ]
+  },
+  {
     "file": "2026-12-06.md",
     "date": "2026-12-06",
     "day": "シンフォニー記念日",
