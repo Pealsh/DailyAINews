@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-15.md",
+    "date": "2026-12-15",
+    "day": "観光バスの日",
+    "title": "AI技術ブリーフ",
+    "count": 7,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】openai/skills — Codex向けAgent Skillsカタログ、ただしREADMEは非推奨を明言",
+      "【GitHub】KeygraphHQ/shannon — 「実際にエクスプロイトできたものだけ報告する」自律型AIペネトレーションテストツール"
+    ]
+  },
+  {
     "file": "2026-12-14.md",
     "date": "2026-12-14",
     "day": "忠臣蔵の日",
