@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-18.md",
+    "date": "2026-12-18",
+    "day": "ナボナの日",
+    "title": "AI技術ブリーフ",
+    "count": 6,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】google-gemini/gemini-skills — Gemini API/SDKの「知識の鮮度切れ」をSKILL.mdで強制上書き",
+      "【GitHub】koala73/worldmonitor — 地政学・市場データをMCPサーバー1本でエージェントに接続"
+    ]
+  },
+  {
     "file": "2026-12-17.md",
     "date": "2026-12-17",
     "day": "飛行機の日",
