@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-19.md",
+    "date": "2026-12-19",
+    "day": "日本人初飛行の日",
+    "title": "AI技術ブリーフ",
+    "count": 9,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】mattpocock/skills — TypeScript教育者が自らの開発手法を27個のSKILL.mdに体系化",
+      "【GitHub】mksglu/context-mode — フックとローカル全文検索でエージェントのコンテキスト消費を99%削減"
+    ]
+  },
+  {
     "file": "2026-12-18.md",
     "date": "2026-12-18",
     "day": "ナボナの日",
