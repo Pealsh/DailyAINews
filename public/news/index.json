@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-20.md",
+    "date": "2026-12-20",
+    "day": "ブリの日",
+    "title": "AI技術ブリーフ",
+    "count": 6,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】sickn33/agentic-awesome-skills — Claude Code/Codex/Cursor/Gemini CLI向け3,873スキルのカタログ＋検証CLI",
+      "【GitHub】0x4m4/hexstrike-ai — 150以上のセキュリティツールをMCP経由でAIエージェントに渡すペンテスト基盤"
+    ]
+  },
+  {
     "file": "2026-12-19.md",
     "date": "2026-12-19",
     "day": "日本人初飛行の日",
