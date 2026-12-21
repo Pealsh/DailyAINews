@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-22.md",
+    "date": "2026-12-22",
+    "day": "冬至",
+    "title": "AI技術ブリーフ",
+    "count": 8,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】affaan-m/ECC — 7種のAIコーディングエージェントに72サブエージェント・329スキルを配る統合ハーネス",
+      "【GitHub】NVIDIA/garak — nmap感覚で使えるLLM脆弱性スキャナー"
+    ]
+  },
+  {
     "file": "2026-12-21.md",
     "date": "2026-12-21",
     "day": "回文の日",
@@ -48,18 +60,6 @@
     ]
   },
   {
-    "file": "2026-12-17.md",
-    "date": "2026-12-17",
-    "day": "飛行機の日",
-    "title": "AI技術ブリーフ",
-    "count": 8,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】mattpocock/skills — 「本物のエンジニアのための」開発工程パッケージ",
-      "【GitHub】KKKKhazix/khazix-skills — 中国発、7種の実用Agent Skillsコレクション"
-    ]
-  },
-  {
     "file": "2026-12-16.md",
     "date": "2026-12-16",
     "day": "フリーランスの日",
@@ -69,54 +69,6 @@
       "今日の技術トレンド要点",
       "【GitHub】obra/superpowers — Agent Skillsで開発手法そのものをパッケージ化",
       "【GitHub】mksglu/context-mode — ツール出力をSQLiteに退避してコンテキスト圧迫を解消"
-    ]
-  },
-  {
-    "file": "2026-12-15.md",
-    "date": "2026-12-15",
-    "day": "観光バスの日",
-    "title": "AI技術ブリーフ",
-    "count": 7,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】openai/skills — Codex向けAgent Skillsカタログ、ただしREADMEは非推奨を明言",
-      "【GitHub】KeygraphHQ/shannon — 「実際にエクスプロイトできたものだけ報告する」自律型AIペネトレーションテストツール"
-    ]
-  },
-  {
-    "file": "2026-12-14.md",
-    "date": "2026-12-14",
-    "day": "忠臣蔵の日",
-    "title": "AI技術ブリーフ",
-    "count": 7,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】DietrichGebert/ponytail — 「怠け者のシニアエンジニア」を演じ、AIに書かせるコードを減らすスキル",
-      "【GitHub】stablyai/orca — 複数のコーディングエージェントを並列運用するデスクトップ＋モバイルアプリ"
-    ]
-  },
-  {
-    "file": "2026-12-13.md",
-    "date": "2026-12-13",
-    "day": "ビタミンの日",
-    "title": "AI技術ブリーフ",
-    "count": 7,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】koala73/worldmonitor — 地政学・市場をAIで要約するMCP対応リアルタイム・ダッシュボード",
-      "【GitHub】mksglu/context-mode — 2日連続トレンド入り、コンテキスト圧縮99.4%のAI開発機能がさらに加速"
-    ]
-  },
-  {
-    "file": "2026-12-12.md",
-    "date": "2026-12-12",
-    "day": "明太子の日",
-    "title": "AI技術ブリーフ",
-    "count": 8,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】cloudflare/security-audit-skill — 多段階エージェントでコードベースを監査するAgent Skill",
-      "【GitHub】forcedotcom/sf-skills — Salesforce公式のApex/Flow/LWC向けAgent Skills集"
     ]
   },
   {
@@ -156,66 +108,6 @@
     ]
   },
   {
-    "file": "2026-12-03.md",
-    "date": "2026-12-03",
-    "day": "カレンダーの日",
-    "title": "AI技術ブリーフ",
-    "count": 7,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】elementalsouls/Claude-BugHunter — バグバウンティ/外部レッドチーム向けClaude Codeスキルバンドル",
-      "【GitHub】mvanhorn/last30days-skill — 直近30日間の話題をSNS横断で調べて出典付きブリーフにするAgent Skill"
-    ]
-  },
-  {
-    "file": "2026-12-02.md",
-    "date": "2026-12-02",
-    "day": "原子炉の日",
-    "title": "AI技術ブリーフ",
-    "count": 7,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】obra/superpowers — コーディングエージェントに開発プロセスを守らせるSKILL.md群",
-      "【GitHub】ag-ui-protocol/ag-ui — どのエージェントフレームワークでもフロントエンドに繋げるイベントプロトコル"
-    ]
-  },
-  {
-    "file": "2026-12-01.md",
-    "date": "2026-12-01",
-    "day": "映画の日",
-    "title": "AI技術ブリーフ",
-    "count": 6,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】n8n-io/nod — 実アプリ・実サイトで\"おつかい\"をするローカル動作のパーソナルエージェント",
-      "【GitHub】firecrawl/firecrawl — \"URLを渡さず欲しいデータを言うだけ\"のエージェント向けWebデータ基盤"
-    ]
-  },
-  {
-    "file": "2026-11-30.md",
-    "date": "2026-11-30",
-    "day": "絵本の日",
-    "title": "AI技術ブリーフ",
-    "count": 8,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】elementalsouls/Claude-BugHunter — バグバウンティ特化のClaude Codeスキル集",
-      "【GitHub】backnotprop/plannotator — エージェントの計画・diff・HTMLをブラウザで注釈レビューするゲートツール"
-    ]
-  },
-  {
-    "file": "2026-11-29.md",
-    "date": "2026-11-29",
-    "day": "いい肉の日",
-    "title": "AI技術ブリーフ",
-    "count": 9,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】obra/superpowers — コーディングエージェント向けの開発手法パッケージ",
-      "【GitHub】mvanhorn/last30days-skill — エンゲージメント順の多媒体調査を1コマンドで行うAgent Skill"
-    ]
-  },
-  {
     "file": "2026-11-28.md",
     "date": "2026-11-28",
     "day": "猫と人の日",
@@ -240,42 +132,6 @@
     ]
   },
   {
-    "file": "2026-11-26.md",
-    "date": "2026-11-26",
-    "day": "いい風呂の日",
-    "title": "AI技術ブリーフ",
-    "count": 9,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】mvanhorn/last30days-skill — 直近30日の話題をエンゲージメントで裏取りするリサーチSkill",
-      "【GitHub】cathrynlavery/diagram-design — 52種の図をSVG埋め込みHTML1枚で生成するエディトリアル系Agent Skill"
-    ]
-  },
-  {
-    "file": "2026-11-25.md",
-    "date": "2026-11-25",
-    "day": "ハイビジョンの日",
-    "title": "AI技術ブリーフ",
-    "count": 11,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】HKUDS/CLI-Anything — 専門ソフトをエージェント操作可能にするCLI/Skill自動生成ツール",
-      "【GitHub】ChromeDevTools/chrome-devtools-mcp — Google公式のブラウザ操作・計測MCPサーバー"
-    ]
-  },
-  {
-    "file": "2026-11-24.md",
-    "date": "2026-11-24",
-    "day": "和食の日",
-    "title": "AI技術ブリーフ",
-    "count": 7,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】obra/superpowers — エージェント向けSkill群＋開発手法フレームワーク",
-      "【GitHub】google-labs-code/stitch-skills — Google Stitch連携のAgent Skills集"
-    ]
-  },
-  {
     "file": "2026-11-23.md",
     "date": "2026-11-23",
     "day": "勤労感謝の日",
@@ -285,42 +141,6 @@
       "今日の技術トレンド要点",
       "【GitHub】wshobson/agents — 7種のAIコーディングツール向けに、1つのMarkdown定義から配布するプラグイン・エージェント・Agent Skillsカタログ",
       "【GitHub】awslabs/cli-agent-orchestrator — AWS Labs製、13種のAIコーディングCLIをtmuxで束ねるマルチエージェント・オーケストレーター"
-    ]
-  },
-  {
-    "file": "2026-11-22.md",
-    "date": "2026-11-22",
-    "day": "いい夫婦の日",
-    "title": "AI技術ブリーフ",
-    "count": 6,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】Tracer-Cloud/opensre — CIの赤を自分で調査し、fix案をPRにpushする自己ホスト型CI/CD信頼性エージェント",
-      "【GitHub】mjmirza/app-store-compliance — 12種のAIコーディングツールにskillとして入り込み、submit前にApp Store/Google Playのリジェクト要因を検出するプレイブック"
-    ]
-  },
-  {
-    "file": "2026-11-21.md",
-    "date": "2026-11-21",
-    "day": "歌舞伎座開業記念日",
-    "title": "AI技術ブリーフ",
-    "count": 8,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】HKUDS/CLI-Anything — ワンコマンドで任意のGUIソフトを「エージェント対応CLI」に変換するAgent Skill/プラグイン",
-      "【GitHub】cursor/plugins — Cursor公式プラグイン集。100超のSaaS連携とエージェント向けCLI設計Skillを無料配布"
-    ]
-  },
-  {
-    "file": "2026-11-20.md",
-    "date": "2026-11-20",
-    "day": "ホテルの日",
-    "title": "AI技術ブリーフ",
-    "count": 9,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】cathrynlavery/diagram-design — ブランドの色とフォントを自動抽出し、51種の図版を1枚のHTML+SVGで描くエディトリアル品質のAgent Skill",
-      "【GitHub】kajisho5/ffmpeg-skill — 42個のFFmpegツール+MCPサーバーでエージェントに「ローカル動画編集者」を持たせるAgent Skill"
     ]
   },
   {
@@ -336,18 +156,6 @@
     ]
   },
   {
-    "file": "2026-11-18.md",
-    "date": "2026-11-18",
-    "day": "土木の日",
-    "title": "AI技術ブリーフ",
-    "count": 8,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】mvanhorn/last30days-skill — Reddit・X・HN等を横断調査しエンゲージメントで順位付けするAgent Skill",
-      "【GitHub】obra/superpowers — 「設計→計画→サブエージェント実装→レビュー」を自動で踏ませるAgent Skills群"
-    ]
-  },
-  {
     "file": "2026-11-17.md",
     "date": "2026-11-17",
     "day": "将棋の日",
@@ -360,18 +168,6 @@
     ]
   },
   {
-    "file": "2026-11-16.md",
-    "date": "2026-11-16",
-    "day": "いいいろの日",
-    "title": "AI技術ブリーフ",
-    "count": 10,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】anthropics/skills — Claude公式のAgent Skills実装・仕様リポジトリ",
-      "【GitHub】ChromeDevTools/chrome-devtools-mcp — ブラウザのデバッグ能力をそのままコーディングエージェントに渡すMCPサーバー"
-    ]
-  },
-  {
     "file": "2026-11-15.md",
     "date": "2026-11-15",
     "day": "七五三",
@@ -381,18 +177,6 @@
       "今日の技術トレンド要点",
       "【GitHub】JuliusBrussee/caveman — 「原人語」でエージェントのトークンを削るAgent Skill+プロキシ",
       "【GitHub】Tencent/LoopForge — 複数のコーディングエージェントCLIをSOPと承認ゲートで統制する自社ホスト型オーケストレーター"
-    ]
-  },
-  {
-    "file": "2026-11-14.md",
-    "date": "2026-11-14",
-    "day": "世界糖尿病デー",
-    "title": "AI技術ブリーフ",
-    "count": 7,
-    "heads": [
-      "今日の技術トレンド要点",
-      "【GitHub】alibaba/open-code-review — 「決定的パイプライン+LLMエージェント」でレビューのブレを抑えるAIコードレビューCLI",
-      "【GitHub】backnotprop/plannotator — エージェントのplanとPRにブラウザから注釈を返す「ループに留まる」ためのワークスペース"
     ]
   },
   {
