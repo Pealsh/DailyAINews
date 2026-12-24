@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-25.md",
+    "date": "2026-12-25",
+    "day": "スケートの日",
+    "title": "AI技術ブリーフ",
+    "count": 8,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】stablyai/orca — 手持ちのClaude Code/Codexをスマホからも操れるBot型IDE",
+      "【GitHub】sickn33/agentic-awesome-skills — 3,946件超のAgent Skillsを束ねるカタログとAAS Core"
+    ]
+  },
+  {
     "file": "2026-12-24.md",
     "date": "2026-12-24",
     "day": "クリスマス・イブ",
