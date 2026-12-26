@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-27.md",
+    "date": "2026-12-27",
+    "day": "浅草仲見世記念日",
+    "title": "AI技術ブリーフ",
+    "count": 7,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】kalil0321/reverse-api-engineer — Webサイトを型付きAPIクライアントに変換するリバースエンジニアリングCLI",
+      "【GitHub】0x0funky/agent-sprite-forge — 1枚の承認だけでゲーム用スプライト一式を作るAgent Skill"
+    ]
+  },
+  {
     "file": "2026-12-26.md",
     "date": "2026-12-26",
     "day": "プロ野球誕生の日",
