@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-30.md",
+    "date": "2026-12-30",
+    "day": "地下鉄記念日",
+    "title": "AI技術ブリーフ",
+    "count": 10,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】mattpocock/skills — Claude Code/Codex/Copilot横断で使える22種のエンジニア向けAgent Skills集",
+      "【GitHub】BitterSecurity/Decepticon — Kaliサンドボックス内で完結する16専門エージェント編成のレッドチームAI"
+    ]
+  },
+  {
     "file": "2026-12-29.md",
     "date": "2026-12-29",
     "day": "福の日",
