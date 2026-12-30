@@ -1,5 +1,17 @@
 [
   {
+    "file": "2026-12-31.md",
+    "date": "2026-12-31",
+    "day": "ベルボトム・ジーンズの日",
+    "title": "AI技術ブリーフ",
+    "count": 7,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】cursor/plugins — Agent Skills・Rules・MCPを1つにまとめた公式プラグイン仕様",
+      "【GitHub】infiniflow/ragflow — ドキュメントをエージェント向け構造化ナレッジに変換するRAGエンジン"
+    ]
+  },
+  {
     "file": "2026-12-30.md",
     "date": "2026-12-30",
     "day": "地下鉄記念日",
