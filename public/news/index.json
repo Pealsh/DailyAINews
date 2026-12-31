@@ -1,5 +1,17 @@
 [
   {
+    "file": "2027-01-01.md",
+    "date": "2027-01-01",
+    "day": "鉄腕アトムの日",
+    "title": "AI技術ブリーフ",
+    "count": 10,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】0x0funky/agent-sprite-forge — テキストから2Dゲームアート一式を生成するAgent Skill集",
+      "【GitHub】mattpocock/skills — 「本物のエンジニアのためのスキル集」27種"
+    ]
+  },
+  {
     "file": "2026-12-31.md",
     "date": "2026-12-31",
     "day": "ベルボトム・ジーンズの日",
