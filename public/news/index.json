@@ -1,5 +1,17 @@
 [
   {
+    "file": "2027-01-02.md",
+    "date": "2027-01-02",
+    "day": "初夢の日",
+    "title": "AI技術ブリーフ",
+    "count": 8,
+    "heads": [
+      "今日の技術トレンド要点",
+      "【GitHub】NVIDIA/SkillEvaluator — Agent Skillの品質・セキュリティ・重複を自動採点するCLI",
+      "【GitHub】KeygraphHQ/shannon — 「実証できた脆弱性のみ報告」する自律型AIペンテスター"
+    ]
+  },
+  {
     "file": "2027-01-01.md",
     "date": "2027-01-01",
     "day": "鉄腕アトムの日",
